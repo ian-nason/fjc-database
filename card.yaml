@@ -11,8 +11,9 @@ intro: |
   Every civil case (SY1988-present), criminal defendant (FY1970-present) and appeal
   (1971-present) reported by the federal courts to the Administrative Office of the
   U.S. Courts, as published in the Federal Judicial Center's Integrated Database
-  (updated quarterly). Column names are the IDB's; -8/-9 and 01/01/1900 sentinels
-  are stored as NULL.
+  (updated quarterly; this release covers through fiscal year 2026, i.e. cases
+  reported through 2026-09-30). Column names are the IDB's; -8/-9 and 01/01/1900
+  sentinels are stored as NULL.
 quick_start_sql: |
   SELECT EXTRACT(YEAR FROM FILEDATE) AS year, COUNT(*) AS civil_cases
   FROM fjc.civil WHERE FILEDATE >= '2015-01-01'
