@@ -1,0 +1,109 @@
+{
+  "attach_file": "fjc.duckdb",
+  "build": {
+    "built_at": "2026-12-20T17:59:46Z",
+    "command": "uv run python build_database.py (branch refresh/2026-11-idb)",
+    "environment": "python 3.12.3, duckdb 1.5.5, Linux x86_64",
+    "git_commit": "8dc6d7ab46681ea7e165d66d3a3a22c508e59eab"
+  },
+  "coverage": {
+    "data_date_range": "civil SY1988 through FY2026 (pending as of 2026-09-30); criminal defendants SY1970 through FY2026; appeals SY1971 through FY2026 (pending as of 2026-09-30)",
+    "source_edition": "FJC IDB cumulative files re-posted 2026-11-24"
+  },
+  "dataset_id": "fjc-database",
+  "dictionary_file": "DICTIONARY.md",
+  "files": [
+    {
+      "bytes": 2684891136,
+      "name": "fjc.duckdb",
+      "role": "database",
+      "sha256": "eb6ceb3426eebd76b8645eafd440821a436d52e61e055bb363cb5db0d540b00e"
+    },
+    {
+      "bytes": 13463,
+      "name": "DICTIONARY.md",
+      "role": "dictionary",
+      "sha256": "cf67b3599b81ce632b6f79cb792e32e3d30bef4925ef686a9a252f8b5ddb1930"
+    }
+  ],
+  "hf_repo": "Nason/fjc-database",
+  "manifest_version": 1,
+  "rights": {
+    "license": "other",
+    "license_link": null,
+    "license_name": null
+  },
+  "schema": {
+    "table_rows": {
+      "appellate": 2427156,
+      "civil": 11070868,
+      "criminal": 7766413
+    },
+    "tables": 3,
+    "total_rows": 21264437
+  },
+  "sources": {
+    "files": [
+      {
+        "bytes": 332825766,
+        "last_modified": "Tue, 24 Nov 2026 13:05:21 GMT",
+        "member": "cv88on.txt",
+        "sha256": "ff1b429a6e7ed1d3bae15e917debff529c6ab1a41fe2b7149286cbc938dd4e33",
+        "stated_coverage": "Civil Cases Cumulative File (Cases terminated in SY 1988 through FY 2026 and cases pending as of September 30, 2026)",
+        "url": "https://www.fjc.gov/sites/default/files/idb/textfiles/cv88on_0.zip"
+      },
+      {
+        "bytes": 254963608,
+        "last_modified": "Tue, 24 Nov 2026 14:10:33 GMT",
+        "member": "cr96on.txt",
+        "sha256": "9f75059e054cb1da323d58bef5f4dea23caccc472e1599a36d89626cf1d29102",
+        "stated_coverage": "Criminal Snapshot Cumulative File (Defendants filed, terminated, and pending in FY 1996 through FY 2026)",
+        "url": "https://www.fjc.gov/sites/default/files/idb/textfiles/cr96on_0.zip"
+      },
+      {
+        "bytes": 35792669,
+        "last_modified": "Tue, 24 Nov 2026 14:43:30 GMT",
+        "member": "ap08on.txt",
+        "sha256": "c02f5820eedcf823cb7ccf0ea0ed05f1107bb63cffae34e9c5c5b3df341300c2",
+        "stated_coverage": "Appellate Cases Cumulative File (Cases terminated in FY 2008 through FY 2026 and cases pending as of September 30, 2026)",
+        "url": "https://www.fjc.gov/sites/default/files/idb/textfiles/ap08on.zip"
+      },
+      {
+        "bytes": 15673434,
+        "last_modified": "Thu, 01 Jan 1970 00:00:00 GMT",
+        "member": "cr70to95.txt",
+        "sha256": "ec7a25822dbaca8a608f5a3ea532b88182ca1c917d0a9ce2fc0834b0fbfe12c7",
+        "stated_coverage": "Criminal Defendants Cumulative File (Defendants terminated in SY 1970 through FY 1995)",
+        "url": "https://www.fjc.gov/sites/default/files/idb/textfiles/cr70to95.zip"
+      },
+      {
+        "bytes": 48017714,
+        "last_modified": "Wed, 23 Aug 2017 15:06:39 GMT",
+        "member": "ap71to07.txt",
+        "sha256": "53af858b0884e5b7b683410f24a331dc78a86655fb2fa052842670f1cc444bc0",
+        "stated_coverage": "Appellate Cases Cumulative File (Cases terminated in SY 1971 through FY 2007)",
+        "url": "https://www.fjc.gov/sites/default/files/idb/textfiles/ap71to07.zip"
+      }
+    ],
+    "landing_page": "https://www.fjc.gov/research/idb",
+    "note": "The FJC re-posted the three cumulative '-present' files on 2026-11-24 under new filenames (cv88on.zip -> cv88on_0.zip, cr96on.zip -> cr96on_0.zip, ap08on_0.zip -> ap08on.zip); the previously pinned URLs now return 404 (verified 2026-12-20). The two closed historical files (cr70to95.zip, ap71to07.zip) are unchanged: identical byte size and Last-Modified to the 2026-09-15 retrieval, and the local September copies' SHA-256 values below were recomputed from those bytes. Member text-file names inside every zip are unchanged (cv88on.txt, cr96on.txt, ap08on.txt, cr70to95.txt, ap71to07.txt), so source_file values in the database are unchanged. cr96on_0.zip is compressed with Deflate64 (handled by the builder's Info-ZIP fallback).",
+    "retrieved_at": "2026-12-20T17:48:00Z"
+  },
+  "verified": {
+    "data_revision": "fddacbc2a826abe796c5a7c9f3e30a3d0a307545",
+    "methods": {
+      "DICTIONARY.md": "git-blob-sha1",
+      "README.md": "git-blob-sha1",
+      "fjc.duckdb": "lfs-sha256",
+      "release-manifest.json": "git-blob-sha1"
+    },
+    "revision": "fd0685209cdaa68bfa811591a58ed516f4936ace",
+    "urls": {
+      "DICTIONARY.md": "https://huggingface.co/datasets/Nason/fjc-database/resolve/fd0685209cdaa68bfa811591a58ed516f4936ace/DICTIONARY.md",
+      "README.md": "https://huggingface.co/datasets/Nason/fjc-database/resolve/fd0685209cdaa68bfa811591a58ed516f4936ace/README.md",
+      "fjc.duckdb": "https://huggingface.co/datasets/Nason/fjc-database/resolve/fd0685209cdaa68bfa811591a58ed516f4936ace/fjc.duckdb",
+      "release-manifest.json": "https://huggingface.co/datasets/Nason/fjc-database/resolve/fd0685209cdaa68bfa811591a58ed516f4936ace/release-manifest.json"
+    },
+    "verified_at": "2026-12-20T18:03:56Z"
+  }
+}
