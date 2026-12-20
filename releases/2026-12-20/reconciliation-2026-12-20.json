@@ -1,0 +1,319 @@
+{
+  "old_revision": "bf29bd25",
+  "new_db": "fjc.duckdb",
+  "gates": {
+    "criminal_null_bucket": {
+      "v_criminal_by_year_null_fy_rows": 0,
+      "view_total_reconciles_with_table": true,
+      "cr70to95_defendants_with_fy_1970_1995": 1420711,
+      "cr70to95_defendants_total": 1420711
+    },
+    "historical_rows_preserved": true
+  },
+  "deltas": {
+    "criminal": {
+      "unit": "fiscal year",
+      "null_bucket": {
+        "old": 0,
+        "new": 0
+      },
+      "rows_added_total": 22451,
+      "rows_removed_total": 0,
+      "added_2025_2027": 22451,
+      "changed_years": {
+        "2026": {
+          "old": 200370,
+          "new": 222821,
+          "delta": 22451
+        }
+      },
+      "by_decade_new": {
+        "1970": 545986,
+        "1980": 494948,
+        "1990": 967626,
+        "2000": 2010875,
+        "2010": 2208838,
+        "2020": 1538140
+      },
+      "by_decade_old": {
+        "1970": 545986,
+        "1980": 494948,
+        "1990": 967626,
+        "2000": 2010875,
+        "2010": 2208838,
+        "2020": 1515689
+      }
+    },
+    "civil": {
+      "unit": "filing year",
+      "null_bucket": {
+        "old": 0,
+        "new": 0
+      },
+      "rows_added_total": 111406,
+      "rows_removed_total": 73,
+      "added_2025_2027": 111402,
+      "changed_years": {
+        "1985": {
+          "old": 36176,
+          "new": 36177,
+          "delta": 1
+        },
+        "1986": {
+          "old": 85723,
+          "new": 85724,
+          "delta": 1
+        },
+        "1988": {
+          "old": 236048,
+          "new": 236049,
+          "delta": 1
+        },
+        "2008": {
+          "old": 268171,
+          "new": 268169,
+          "delta": -2
+        },
+        "2009": {
+          "old": 277197,
+          "new": 277196,
+          "delta": -1
+        },
+        "2010": {
+          "old": 291114,
+          "new": 291112,
+          "delta": -2
+        },
+        "2012": {
+          "old": 270292,
+          "new": 270291,
+          "delta": -1
+        },
+        "2014": {
+          "old": 298103,
+          "new": 298102,
+          "delta": -1
+        },
+        "2016": {
+          "old": 294006,
+          "new": 294004,
+          "delta": -2
+        },
+        "2017": {
+          "old": 275584,
+          "new": 275582,
+          "delta": -2
+        },
+        "2018": {
+          "old": 278652,
+          "new": 278650,
+          "delta": -2
+        },
+        "2019": {
+          "old": 296508,
+          "new": 296504,
+          "delta": -4
+        },
+        "2020": {
+          "old": 495246,
+          "new": 495247,
+          "delta": 1
+        },
+        "2021": {
+          "old": 328103,
+          "new": 328084,
+          "delta": -19
+        },
+        "2022": {
+          "old": 265997,
+          "new": 265993,
+          "delta": -4
+        },
+        "2023": {
+          "old": 361843,
+          "new": 361817,
+          "delta": -26
+        },
+        "2024": {
+          "old": 269289,
+          "new": 269282,
+          "delta": -7
+        },
+        "2025": {
+          "old": 314096,
+          "new": 314122,
+          "delta": 26
+        },
+        "2026": {
+          "old": 199417,
+          "new": 310793,
+          "delta": 111376
+        }
+      },
+      "by_decade_new": {
+        "1900": 1,
+        "1930": 1,
+        "1940": 1,
+        "1950": 11,
+        "1960": 71,
+        "1970": 1335,
+        "1980": 816706,
+        "1990": 2415366,
+        "2000": 2614927,
+        "2010": 2877111,
+        "2020": 2345338
+      },
+      "by_decade_old": {
+        "1900": 1,
+        "1930": 1,
+        "1940": 1,
+        "1950": 11,
+        "1960": 71,
+        "1970": 1335,
+        "1980": 816703,
+        "1990": 2415366,
+        "2000": 2614930,
+        "2010": 2877125,
+        "2020": 2233991
+      }
+    },
+    "appellate": {
+      "unit": "docketing year",
+      "null_bucket": {
+        "old": 1,
+        "new": 1
+      },
+      "rows_added_total": 11630,
+      "rows_removed_total": 0,
+      "added_2025_2027": 11624,
+      "changed_years": {
+        "2024": {
+          "old": 40189,
+          "new": 40195,
+          "delta": 6
+        },
+        "2025": {
+          "old": 42793,
+          "new": 42797,
+          "delta": 4
+        },
+        "2026": {
+          "old": 22703,
+          "new": 34323,
+          "delta": 11620
+        }
+      },
+      "by_decade_new": {
+        "1950": 6,
+        "1960": 4017,
+        "1970": 169382,
+        "1980": 326137,
+        "1990": 493413,
+        "2000": 604472,
+        "2010": 540162,
+        "2020": 289566
+      },
+      "by_decade_old": {
+        "1950": 6,
+        "1960": 4017,
+        "1970": 169382,
+        "1980": 326137,
+        "1990": 493413,
+        "2000": 604472,
+        "2010": 540162,
+        "2020": 277936
+      }
+    }
+  },
+  "table_counts": {
+    "old": {
+      "civil": 10959535,
+      "criminal": 7743962,
+      "appellate": 2415526
+    },
+    "new": {
+      "civil": 11070868,
+      "criminal": 7766413,
+      "appellate": 2427156
+    },
+    "delta": {
+      "civil": 111333,
+      "criminal": 22451,
+      "appellate": 11630
+    }
+  },
+  "by_source_file": {
+    "old": {
+      "civil": [
+        [
+          "cv88on.txt",
+          10959535
+        ]
+      ],
+      "criminal": [
+        [
+          "cr70to95.txt",
+          1420711
+        ],
+        [
+          "cr96on.txt",
+          6323251
+        ]
+      ],
+      "appellate": [
+        [
+          "ap08on.txt",
+          1000613
+        ],
+        [
+          "ap71to07.txt",
+          1414913
+        ]
+      ]
+    },
+    "new": {
+      "civil": [
+        [
+          "cv88on.txt",
+          11070868
+        ]
+      ],
+      "criminal": [
+        [
+          "cr70to95.txt",
+          1420711
+        ],
+        [
+          "cr96on.txt",
+          6345702
+        ]
+      ],
+      "appellate": [
+        [
+          "ap08on.txt",
+          1012243
+        ],
+        [
+          "ap71to07.txt",
+          1414913
+        ]
+      ]
+    }
+  },
+  "max_dates": {
+    "old": {
+      "civil_max_filedate": "2026-06-30",
+      "civil_max_termdate": "2026-06-30",
+      "criminal_max_fy": 2026,
+      "appellate_max_dktdate": "2026-06-30"
+    },
+    "new": {
+      "civil_max_filedate": "2026-09-30",
+      "civil_max_termdate": "2026-09-30",
+      "criminal_max_fy": 2026,
+      "appellate_max_dktdate": "2026-09-30"
+    }
+  },
+  "failures": [],
+  "result": "PASS"
+}

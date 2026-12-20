@@ -1,0 +1,54 @@
+
+[1/3] civil
+  cv88on.clean.txt: 11,070,868 rows x 46 cols; 638 malformed rows skipped
+  -> civil: 11,070,868 rows
+
+[2/3] criminal
+  cr70to95.clean.txt: 1,420,711 rows x 39 cols; 0 malformed rows skipped
+  cr96on.clean.txt: 6,345,702 rows x 144 cols; 0 malformed rows skipped
+  -> criminal: 7,766,413 rows
+
+[3/3] appellate
+  ap71to07.clean.txt: 1,414,913 rows x 57 cols; 0 malformed rows skipped
+  ap08on.clean.txt: 1,012,243 rows x 54 cols; 0 malformed rows skipped
+  -> appellate: 2,427,156 rows
+
+Views
+  v_civil_by_year
+  v_criminal_by_year
+  v_appeals_by_year
+
+Metadata + dictionary
+  civil: 47 columns
+  criminal: 176 columns
+  appellate: 71 columns
+  Exported DICTIONARY.md
+
+  Validation:
+    [PASS] civil non-empty  (11,070,868 rows)
+    [PASS] criminal non-empty  (7,766,413 rows)
+    [PASS] appellate non-empty  (2,427,156 rows)
+    [PASS] civil FILEDATE parsed (> 99%)  (100.000%)
+    [PASS] civil latest filing is recent  (2026-09-30)
+    [PASS] criminal covers FY1970-present  (57)
+    [PASS] criminal FILEDATE is a DATE column  (DATE)
+    [PASS] criminal has no lowercase duplicate columns  (0)
+    [PASS] criminal FILEDATE parsed (> 95%)  (99.995%)
+    [PASS] appellate DKTDATE parsed (> 99%)  (100.000%)
+    [PASS] appellate latest docket is recent  (2026-09-30)
+    [PASS] civil NOS present (> 99%)  (100.000%)
+    [PASS] v_civil_by_year runs  (4464)
+    [PASS] v_criminal_by_year runs  (11502)
+    [PASS] v_appeals_by_year runs  (733)
+    [PASS] v_criminal_by_year covers every fiscal year in criminal  (0)
+    [PASS] v_criminal_by_year totals reconcile with criminal  (True)
+    [PASS] v_criminal_by_year has no NULL-year bucket  (0)
+    [PASS] cv88on.txt: malformed rows < 0.01%  (638 of 11,070,868)
+    [PASS] cr70to95.txt: malformed rows < 0.01%  (0 of 1,420,711)
+    [PASS] cr96on.txt: malformed rows < 0.01%  (0 of 6,345,702)
+    [PASS] ap71to07.txt: malformed rows < 0.01%  (0 of 1,414,913)
+    [PASS] ap08on.txt: malformed rows < 0.01%  (0 of 1,012,243)
+
+  Validation: 0 failure(s)
+
+BUILD DONE in 6.2 min; 21,264,437 rows; 2.50 GB

@@ -2,11 +2,14 @@
 """Build fjc.duckdb from the Federal Judicial Center's Integrated Database (IDB).
 
 Sources (tab-delimited text inside zips, https://www.fjc.gov/research/idb):
-    cv88on.zip     civil cases filed/terminated/pending, SY1988-present (updated quarterly)
+    cv88on_0.zip   civil cases filed/terminated/pending, SY1988-present (updated quarterly)
     cr70to95.zip   criminal defendants FY1970-FY1995
-    cr96on.zip     criminal defendants FY1996-present
+    cr96on_0.zip   criminal defendants FY1996-present
     ap71to07.zip   appellate cases 1971-2007
-    ap08on_0.zip   appellate cases 2008-present
+    ap08on.zip     appellate cases 2008-present
+(The FJC re-posted the three "-present" cumulative files on 2026-11-24 under new
+names — cv88on.zip -> cv88on_0.zip, cr96on.zip -> cr96on_0.zip, ap08on_0.zip ->
+ap08on.zip; the old URLs now 404. Member text files inside are named as before.)
 (The bankruptcy extract is only available through the FJC's interactive tool.)
 
 Usage:
@@ -36,9 +39,9 @@ DEFAULT_OUTPUT = "fjc.duckdb"
 
 # table -> list of (zip name, member name)
 SOURCES = {
-    "civil": [("cv88on.zip", "cv88on.txt")],
-    "criminal": [("cr70to95.zip", "cr70to95.txt"), ("cr96on.zip", "cr96on.txt")],
-    "appellate": [("ap71to07.zip", "ap71to07.txt"), ("ap08on_0.zip", "ap08on.txt")],
+    "civil": [("cv88on_0.zip", "cv88on.txt")],
+    "criminal": [("cr70to95.zip", "cr70to95.txt"), ("cr96on_0.zip", "cr96on.txt")],
+    "appellate": [("ap71to07.zip", "ap71to07.txt"), ("ap08on.zip", "ap08on.txt")],
 }
 
 TABLE_DESCRIPTIONS = {

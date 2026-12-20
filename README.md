@@ -2,7 +2,7 @@
 
 # FJC Integrated Database (IDB)
 
-Federal district-court civil records, criminal-defendant records and appeals from the Federal Judicial Center (FJC) Integrated Database (IDB). Civil records cover statistical years (SY) 1988 through June 2026; criminal defendants cover fiscal years (FY) 1970–2025; appeals cover 1971 through June 2026. Use this database to study filing patterns, case dispositions and sentences. Reopened or transferred civil matters can have multiple records, so row counts are not counts of unique cases.
+Federal district-court civil records, criminal-defendant records and appeals from the Federal Judicial Center (FJC) Integrated Database (IDB). Civil records cover statistical years (SY) 1988 through fiscal year 2026 (cases pending as of 2026-09-30 included); criminal defendants cover fiscal years (FY) 1970–2026; appeals cover 1971 through FY2026. Use this database to study filing patterns, case dispositions and sentences. Reopened or transferred civil matters can have multiple records, so row counts are not counts of unique cases.
 
 <a id="quick-start"></a>
 
@@ -45,13 +45,13 @@ Queries run on your computer and read the byte ranges they need. A small result 
 
 ## Tables and coverage
 
-**About 21.1 million records across three tables.**
+**About 21.3 million records across three tables** (FJC extracts re-posted 2026-11-24, covering through the FY2026 close, 2026-09-30).
 
 | Table  |  Rows  |  Coverage |
 | ------- | -----: | ---------- |
-| `civil`  |  10.96M  |  cases filed, terminated or pending, statistical year 1988 through 2026-06-30 |
-| `criminal`  |  7.74M  |  defendants, FY1970 through 2025 |
-| `appellate`  |  2.42M  |  appeals docketed 1971 through 2026-06-30 |
+| `civil`  |  11.07M  |  cases filed, terminated or pending, statistical year 1988 through FY2026; pending as of 2026-09-30 |
+| `criminal`  |  7.77M  |  defendants, FY1970 through FY2026 |
+| `appellate`  |  2.43M  |  appeals docketed 1971 through FY2026; pending as of 2026-09-30 |
 
 Bankruptcy data (2008+) exists in the IDB but the FJC only serves it through its interactive query tool, not as a bulk file, so it is not included.
 
@@ -88,8 +88,8 @@ docket numbers, statute titles/sections and nature-of-suit codes stay text.
   case as of the extract, with `TAPEYEAR` the statistical year it was last reported;
   pending cases have no `TERMDATE`. A reopened, reinstated, remanded or transferred case
   gets a new record with an `ORIGIN` code of 4-7 (see the codebook), so the docket key
-  `(CIRCUIT, DISTRICT, OFFICE, DOCKET)` is not unique: 10,959,535 rows carry 10,506,944
-  distinct docket keys, and 957,929 rows have a reopening-type `ORIGIN`. To count original
+  `(CIRCUIT, DISTRICT, OFFICE, DOCKET)` is not unique: 11,070,868 rows carry 10,615,432
+  distinct docket keys, and 962,050 rows have a reopening-type `ORIGIN`. To count original
   filings use `ORIGIN = 1` (or `ORIGIN IN (1, 2, 3)` for original, removed and remanded
   filings); to follow one case take all rows with its docket key ordered by `FILEDATE`.
 - **Criminal rows are defendants, not cases**; join `DOCKET` + `CIRCUIT` + `DISTRICT` +
@@ -136,7 +136,7 @@ SELECT fiscal_year, COUNT(*) FROM fjc.criminal GROUP BY 1 ORDER BY 1;
 
 Source: [Federal Judicial Center (Integrated Database)](https://www.fjc.gov/research/idb). License: Public domain.
 
-The federal courts report these records to the Administrative Office of the U.S. Courts; the FJC publishes quarterly text extracts. The included files are `cv88on.zip` (civil), `cr70to95.zip` and `cr96on.zip` (criminal), and `ap71to07.zip` and `ap08on_0.zip` (appeals).
+The federal courts report these records to the Administrative Office of the U.S. Courts; the FJC publishes quarterly text extracts. The included files are `cv88on_0.zip` (civil), `cr70to95.zip` and `cr96on_0.zip` (criminal), and `ap71to07.zip` and `ap08on.zip` (appeals; filenames as re-posted by the FJC on 2026-11-24).
 
 Column names are the IDB's own (uppercase). Their meaning and code values are in the
 FJC codebooks copied into `docs/`:
